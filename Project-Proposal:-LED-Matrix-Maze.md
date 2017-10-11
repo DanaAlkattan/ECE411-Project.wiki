@@ -15,7 +15,11 @@
 
 ###  Scope
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
-
+### Evaluation
+[The following methods and factor will be used in order to evaluate the efficacy of the Project:]
+* Timing.
+* Cost vs Benefit Analysis.
+* Teamwork and Communication via each member.
 ###  Timeframe
                                        Tasks                             Start/End Date
 
