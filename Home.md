@@ -3,4 +3,4 @@
 ## **Week 1-2 Minutes**
 **Ideas for the Project**
 * Music Beat Box
-* LED Matrix Maze
+* LED Matrix maze 
