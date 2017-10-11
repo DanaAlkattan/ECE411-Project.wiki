@@ -1,6 +1,10 @@
 10/12/2016, Group 10
 ## Project Proposal: LED Matrix Maze
-
+## Team Members:
+* Thao Tran
+* Dana Atkatten
+* William Boyd
+* Andrew Vo
 ###  Background
 [Why is the project being undertaken? Describe an opportunity or problem that the project is to address.]
 
