@@ -8,3 +8,4 @@
 * LEDs Matrix Ideas:
   * Matrix Maze 
   * Snake Game
+Chosen: LED Matrix maze with accelerometer input.
