@@ -15,10 +15,16 @@
 ###  Timeframe
                                        Tasks                             Start/End Date
 
-* Phase One
-* Phase Two
-* Phase Three
-* Phase Four
+* Team Form
+* Project Idea List
+* Project Decision and Proposal
+* Preliminary Schematic
+* Final Schematic
+* Preliminary layout
+* Final layout
+* Preliminary Report
+* Final Report
+* Presentation
 
 
 ###  Project Budget 
