@@ -5,9 +5,9 @@
 [Why is the project being undertaken? Describe an opportunity or problem that the project is to address.]
 
 ###  Objectives 
-·         [specific & measurable objective 1]
-·         [specific & measurable objective 2]
-·         [specific & measurable objective 3]
+* [specific & measurable objective 1]
+* [specific & measurable objective 2]
+* [specific & measurable objective 3]
 
 ###  Scope
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
