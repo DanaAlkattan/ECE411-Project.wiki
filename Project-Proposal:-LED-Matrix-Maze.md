@@ -21,8 +21,8 @@ The following methods and factor will be used in order to evaluate the efficacy 
 * Cost vs Benefit Analysis.
 * Teamwork and Communication via each member.
 ###  Timeframe
-| **Tasks                                        | Expected Finish Date**|
-|------------------------------------------------|-----------------------|
+| Tasks                                          | Expected Finish Date|
+|------------------------------------------------|---------------------|
 | Team Form                                      | 10/05/17|         
 | Project Idea List                              | 10/12/17| 
 | Project Decision and Proposal                  | 10/19/17|
