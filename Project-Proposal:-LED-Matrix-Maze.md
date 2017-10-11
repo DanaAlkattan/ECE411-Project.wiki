@@ -21,17 +21,17 @@ The following methods and factor will be used in order to evaluate the efficacy 
 * Cost vs Benefit Analysis.
 * Teamwork and Communication via each member.
 ###  Timeframe
-  **Tasks                                         Expected Finish Date**
- Team Form                                       10/05/17
- Project Idea List                               10/12/17 
- Project Decision and Proposal                   10/19/17
- Preliminary Schematic                           10/26/17
- Final Schematic                                 11/02/17
- Preliminary layout                              11/09/17
- Final layout                                    11/16/17
- Preliminary Report                              11/23/17
- Final Report                                    11/30/17
- Presentation                                    12/4-12/8
+| **Tasks                                        | Expected Finish Date**|
+| Team Form                                      | 10/05/17|         
+| Project Idea List                              | 10/12/17| 
+| Project Decision and Proposal                  | 10/19/17|
+| Preliminary Schematic                          | 10/26/17|
+| Final Schematic                                | 11/02/17|
+| Preliminary layout                             | 11/09/17|
+| Final layout                                   | 11/16/17|
+| Preliminary Report                             | 11/23/17|
+| Final Report                                   | 11/30/17|
+| Presentation                                   | 12/4-12/8|
 
 
 ###  Project Budget 
