@@ -1,5 +1,6 @@
 10/12/2016, Group 10
-                                                 ** Project Proposal: LED Matrix Maze**
+
+                                          ** Project Proposal: LED Matrix Maze**
 
 ###  Background
 
