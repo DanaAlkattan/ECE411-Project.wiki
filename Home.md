@@ -2,5 +2,8 @@
 
 ## **Week 1-2 Minutes**
 **Ideas for the Project**
+*Smoke Alarm System
 * Music Beat Box
-* LED Matrix maze 
+* Light Directional detector
+* LEDs Matrix Ideas:
+** Matrix Maze 
