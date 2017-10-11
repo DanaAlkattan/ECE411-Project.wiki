@@ -6,4 +6,4 @@
 * Music Beat Box
 * Light Directional detector
 * LEDs Matrix Ideas:
-** Matrix Maze 
+* * Matrix Maze 
