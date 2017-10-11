@@ -7,5 +7,6 @@
 * Light Directional detector
 * LEDs Matrix Ideas:
   * Matrix Maze 
-  * Snake Game
-Chosen: LED Matrix maze with accelerometer input.
+  * Snake Game Chosen: LED Matrix maze with accelerometer input.
+## **Final Project Decision**
+ LEDs Matrix Maze with accelerometer sensor.
