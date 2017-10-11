@@ -13,7 +13,7 @@
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
 
 ###  Timeframe
-                              Tasks                      Start/End Date
+                                       Tasks                             Start/End Date
 
 * Phase One
 * Phase Two
