@@ -36,15 +36,15 @@ The following methods and factor will be used in order to evaluate the efficacy 
 | Final Report                                   | 11/30/17|
 | Presentation                                   | 12/4-12/8|
 
-
-###  Project Budget 
-[Describe the main project expenses]
-
 ### Project Component list
 * Microcontroller
 * Accelerator
 * 8 X 8 LED Matrix 
 * Resistors 
 * Capacitors  
+
+###  Project Budget 
+[Describe the main project expenses]
+
 
      
