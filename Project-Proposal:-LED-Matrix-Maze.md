@@ -15,6 +15,8 @@
 
 ###  Scope
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
+
+
 ### Evaluation
 The following methods and factor will be used in order to evaluate the efficacy of the Project:
 * Timing.
@@ -38,6 +40,11 @@ The following methods and factor will be used in order to evaluate the efficacy 
 ###  Project Budget 
 [Describe the main project expenses]
 
-
+### Project Component list
+* Microcontroller
+* Accelerator
+* 8 X 8 LED Matrix 
+* Resistors 
+* Capacitors  
 
      
