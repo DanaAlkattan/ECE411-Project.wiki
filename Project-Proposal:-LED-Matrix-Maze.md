@@ -12,7 +12,7 @@ Our project is to create an interactive self-generating maze game. A single play
 * Get familiar with EagleCad/AutoCad to create PCB.
 * To use AVR Programming kit to burn Bootloader onto AVR Microcontroler.
 * To gain experience in soldering surface mount components onto PCB board.
-* To have project be assembled and tested at the end of the course.
+* To have project be assembled, debugged and tested at the end of the course.
 
 ###  Scope
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
