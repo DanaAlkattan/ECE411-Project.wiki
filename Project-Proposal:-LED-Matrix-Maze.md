@@ -1,27 +1,29 @@
 10/12/2016, Group 10
-## Project Proposal: LED Matrix Maze
+## LED Matrix Maze Project Proposal
 ## Team Members:
 * Thao Tran
 * Dana Atkatten
 * William Boyd
 * Andrew Vo
-###  Background
-[Why is the project being undertaken? Describe an opportunity or problem that the project is to address.]
+###  Overview
+Our project is to create an interactive self-generating maze game. A single player will navigate an entry point to its destination on a 16x16 LEDs Matrix Maze by tilting the board which was set up with an Accelerometer sensor. The team will implement a algorithm for the self-generating maze and how to control the entry point via C programming language.
 
 ###  Objectives 
-* [specific & measurable objective 1]
-* [specific & measurable objective 2]
-* [specific & measurable objective 3]
+* Get familiar with EagleCad/AutoCad to create PCB.
+* To use AVR Programming kit to burn Bootloader onto AVR Microcontroler.
+* To gain experience in soldering surface mount components.
+* To have project be assembled and tested at the end of the course.
 
 ###  Scope
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
-
-
+### Documentation and Access
+All the code and documentation files of the project will be sharing via GitHub (https://www.github.com).
 ### Evaluation
 The following methods and factor will be used in order to evaluate the efficacy of the Project:
 * Timing.
 * Cost vs Benefit Analysis.
 * Teamwork and Communication via each member.
+
 ###  Timeframe
 | Tasks                                          | Expected Finish Date|
 |------------------------------------------------|---------------------|
@@ -44,7 +46,8 @@ The following methods and factor will be used in order to evaluate the efficacy 
 * Capacitors  
 
 ###  Project Budget 
-The cost of product is estimated to vary between 75$ to 200$ per board.
+Estimated cost: Vary between 75$-200$ per board.
 
+### Conclusion
 
      
