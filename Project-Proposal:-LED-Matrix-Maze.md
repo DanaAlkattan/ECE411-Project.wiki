@@ -44,7 +44,7 @@ The following methods and factor will be used in order to evaluate the efficacy 
 * Capacitors  
 
 ###  Project Budget 
-[Describe the main project expenses]
+The cost of product is estimated to vary between 75$ to 200$ per board.
 
 
      
