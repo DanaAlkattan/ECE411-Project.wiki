@@ -16,8 +16,13 @@ Our project is to create an interactive self-generating maze game. A single play
 
 ###  Scope
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
+
+### Design and Technical Approach
+[General ideas/steps of how we're going to do the project]
+
 ### Documentation and Access
 All the code and documentation files of the project will be sharing via GitHub (https://www.github.com).
+
 ### Evaluation
 The following methods and factor will be used in order to evaluate the efficacy of the Project:
 * Timing.
@@ -40,14 +45,15 @@ The following methods and factor will be used in order to evaluate the efficacy 
 
 ### Project Component list
 * Microcontroller
-* Accelerator
+* Crystal Oscillator
+* Accelerometer
 * 8 X 8 LED Matrix 
 * Resistors 
 * Capacitors  
 
 ###  Project Budget 
-Estimated cost: Vary between 75$-200$ per board.
+Estimated cost varies between 75$-200$ per board. The total cost is estimated around 500$.
 
 ### Conclusion
-
+[something]
      
