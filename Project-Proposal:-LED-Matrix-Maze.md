@@ -13,6 +13,7 @@ Our project is to create an interactive self-generating maze game. A single play
 * To use AVR Programming kit to burn Bootloader onto AVR Microcontroler.
 * To gain experience in soldering surface mount components onto PCB board.
 * To have project be assembled, debugged and tested at the end of the course.
+* To gain experience in project management; i.e. documentation, budgeting, Timeline, etc..  
 
 ###  Scope
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
