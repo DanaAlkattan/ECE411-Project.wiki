@@ -6,12 +6,12 @@
 * William Boyd
 * Andrew Vo
 ###  Overview
-Our project is to create an interactive self-generating maze game. A single player will navigate an entry point to its destination on a 16x16 LEDs Matrix Maze by tilting the board which was set up with an Accelerometer sensor. The team will implement a algorithm for the self-generating maze and how to control the entry point via C programming language.
+Our project is to create an interactive self-generating maze game. A single player will navigate an entry point to its destination on a 16x16 LEDs Matrix Maze by tilting the board which was set up with an Accelerometer sensor. The team will implement an algorithm for the self-generating maze and how to control the entry point via C programming language.
 
 ###  Objectives 
 * Get familiar with EagleCad/AutoCad to create PCB.
 * To use AVR Programming kit to burn Bootloader onto AVR Microcontroler.
-* To gain experience in soldering surface mount components.
+* To gain experience in soldering surface mount components onto PCB board.
 * To have project be assembled and tested at the end of the course.
 
 ###  Scope
