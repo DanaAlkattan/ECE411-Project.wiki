@@ -19,6 +19,8 @@ Our project is to create an interactive self-generating maze game. A single play
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
 
 ### Design and Technical Approach
+The project will be designed and debugged in specific steps:
+1.
 [General ideas/steps of how we're going to do the project]
 
 ### Documentation and Access
