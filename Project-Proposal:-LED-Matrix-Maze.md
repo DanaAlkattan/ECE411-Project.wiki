@@ -22,7 +22,7 @@ Our project is to create an interactive self-generating maze game. A single play
 [General ideas/steps of how we're going to do the project]
 
 ### Documentation and Access
-All the code and documentation files of the project will be sharing via GitHub (https://www.github.com).
+All the code and documentation files of the project will be sharing via GitHub (https://www.github.com/DanaAlkatten/ECE411-Project).
 
 ### Evaluation
 The following methods and factor will be used in order to evaluate the efficacy of the Project:
