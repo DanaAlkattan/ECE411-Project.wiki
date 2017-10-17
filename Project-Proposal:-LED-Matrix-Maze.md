@@ -18,13 +18,20 @@ Our project is to create an interactive self-generating maze game. A single play
 ###  Scope
 [What will be the end result of the project? Describe what phases of work will be undertaken.]
 
-### Design and Technical Approach
-The project will be designed and debugged in specific steps:
-1.
-[General ideas/steps of how we're going to do the project]
+### Design and Technical Approach   
+The project will be designed and debugged in specific steps:  
+
+1. Code the maze program using arduino uno  
+2. Design schematic for each section of project  
+3. Wire and test each section individually using arduino uno as microcontroller
+4. Wire and test each section using individual atmel328p as microcontroller  
+5. Prepare final design schematic and board for production.    
+  
+ 
+[General ideas/steps of how we're going to do the project]  
 
 ### Documentation and Access
-All the code and documentation files of the project will be sharing via GitHub (https://github.com/DanaAlkattan/ECE411-Project).
+All the code and documentation files of the project will be shared via GitHub (https://github.com/DanaAlkattan/ECE411-Project).
 
 ### Evaluation
 The following methods and factor will be used in order to evaluate the efficacy of the Project:
