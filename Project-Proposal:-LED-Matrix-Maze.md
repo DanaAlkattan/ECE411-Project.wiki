@@ -45,12 +45,15 @@ The following methods and factor will be used in order to evaluate the efficacy 
 | Presentation                                   | 12/4-12/8|
 
 ### Project Component list
-* Microcontroller
-* Crystal Oscillator
-* Accelerometer
-* 8 X 8 LED Matrix 
+* ATmega328 8-bits AVR microcontrollers
+* Crystal oscillators
+* Accelerometers
+* 8 X 8 LED Matrices
 * Resistors 
-* Capacitors  
+* Capacitors 
+* 5V voltage regulators 
+* Battery holders
+* 9V batteries (for powering up the chip)
 
 ###  Project Budget 
 Estimated cost varies between 75$-200$ per board. The total cost is estimated around 500$.
