@@ -8,7 +8,15 @@
 ###  Overview
 Our project is to create an interactive self-generating maze game. A single player will navigate an entry point to its destination on a 16x16 LEDs Matrix Maze by tilting the board which was set up with an Accelerometer sensor. The team will implement an algorithm for the self-generating maze and how to control the entry point via C programming language.
 
-### Background
+### Background  
+We were presented with the requirements for this practicum that the project must:  
+* Have one or more sensors (inputs).
+* Have one or more actuators (outputs).
+* Have one or more processing modules which control actuators based on sensors.
+* Use a two or more layer PCB.
+* Use 25% or more surface mount components that can be hand soldered.
+
+
 In order to complete with the requirements for the practicum class, we are designing a tilt maze type game for an LED matrix. The product will have as actuators one or two individual LEDs and an LED matrix. It will have as sensors one or two simple buttons and an accelerometer. We believe that this design will meet the project requirements and is realizable in the time allowed.
 
 ###  Objectives 
