@@ -17,7 +17,7 @@ We were presented with the requirements for this practicum that the project must
 * Use 25% or more surface mount components that can be hand soldered.
 
 
-In order to complete with the requirements for the practicum class, we are designing a tilt maze type game for an LED matrix. The product will have as actuators one or two individual LEDs and an LED matrix. It will have as sensors one or two simple buttons and an accelerometer. We believe that this design will meet the project requirements and is realizable in the time allowed.
+In order to complete with the requirements for the practicum class, we are designing a tilt maze type game for an LED matrix. It will use an Atmel atmega 328p microcontroller to control all inputs and outputs. The product will have as actuators one or two individual LEDs and an LED matrix. It will have as sensors one or two simple buttons and an accelerometer. We believe that this design will meet the project requirements and is realizable in the time allowed.
 
 ###  Objectives 
 * Get familiar with EagleCad to create PCB.
