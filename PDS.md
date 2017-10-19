@@ -7,28 +7,32 @@
 * Andrew Vo
 ###  Overview
 Our project is to create an interactive self-generating maze game. A single player will navigate an entry point to its destination on a 16x16 LEDs Matrix Maze by tilting the board which was set up with an Accelerometer sensor. The team will implement an algorithm for the self-generating maze and how to control the entry point via C programming language.
+### Background
 
 ###  Objectives 
 * Get familiar with EagleCad to create PCB.
-* To use AVR Programming kit to burn Bootloader onto AVR Microcontroler.
+* To use AVR Programming Kit to burn Bootloader onto AVR Microcontroler.
 * To gain experience in soldering surface mount components onto PCB board.
 * To have project be assembled, debugged and tested at the end of the course.
 * To gain experience in project management; i.e. documentation, budgeting, Timeline, etc..  
+### Project Requirement
 
-###  Scope
-[What will be the end result of the project? Describe what phases of work will be undertaken.]
+###  Statement
+[What will be the end result of the project? 
 
 ### Design and Technical Approach   
 The project will be designed and debugged in specific steps:  
 
-1. Code the maze program using arduino uno  
-2. Design schematic for each section of project  
-3. Wire and test each section individually using arduino uno as microcontroller
-4. Wire and test each section using individual atmel328p as microcontroller  
-5. Prepare final design schematic and board for production.    
-  
- 
+1. Code the maze program using Arduino UNO.
+2. Design schematic for each section of project.  
+3. Wire and test each section individually using Arduino UNO as Microcontroller.
+4. Wire and test each section using individual Atmel328p as Microcontroller.  
+5. Prepare final design schematic and board for production.
+    
 [General ideas/steps of how we're going to do the project]  
+
+### Functionality/Performance/Economic/(Include marketing requirement)
+[something]  
 
 ### Documentation and Access
 All the code and documentation files of the project will be shared via GitHub (https://github.com/DanaAlkattan/ECE411-Project).
@@ -67,6 +71,5 @@ The following methods and factor will be used in order to evaluate the efficacy 
 ###  Project Budget 
 Estimated cost varies between 75$-200$ per board. The total cost is estimated around 500$.
 
-### Conclusion
-[something]
+
      
