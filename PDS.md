@@ -2,7 +2,7 @@
 ## LED Matrix Maze Project Proposal
 ## Team Members:
 * Thao Tran
-* Dana Alkatten
+* Dana Alkattan
 * William Boyd
 * Andrew Vo
 ###  Overview
