@@ -7,7 +7,9 @@
 * Andrew Vo
 ###  Overview
 Our project is to create an interactive self-generating maze game. A single player will navigate an entry point to its destination on a 16x16 LEDs Matrix Maze by tilting the board which was set up with an Accelerometer sensor. The team will implement an algorithm for the self-generating maze and how to control the entry point via C programming language.
+
 ### Background
+[something]
 
 ###  Objectives 
 * Get familiar with EagleCad to create PCB.
@@ -15,14 +17,19 @@ Our project is to create an interactive self-generating maze game. A single play
 * To gain experience in soldering surface mount components onto PCB board.
 * To have project be assembled, debugged and tested at the end of the course.
 * To gain experience in project management; i.e. documentation, budgeting, Timeline, etc..  
+
 ### Project Requirement
+* Have one or more sensors (inputs).
+* Have one or more actuators (outputs).
+* Have one or more processing modules which control actuators based on sensors.
+* Use a two or more layer PCB.
+* Use 25% or more surface mount components that can be hand soldered.
 
 ###  Statement
 [What will be the end result of the project? 
 
 ### Design and Technical Approach   
 The project will be designed and debugged in specific steps:  
-
 1. Code the maze program using Arduino UNO.
 2. Design schematic for each section of project.  
 3. Wire and test each section individually using Arduino UNO as Microcontroller.
