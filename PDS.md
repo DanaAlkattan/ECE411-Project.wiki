@@ -26,12 +26,6 @@ In order to complete with the requirements for the practicum class, we are desig
 * To have project be assembled, debugged and tested at the end of the course.
 * To gain experience in project management; i.e. documentation, budgeting, Timeline, etc..  
 
-### Project Requirement
-* Have one or more sensors (inputs).
-* Have one or more actuators (outputs).
-* Have one or more processing modules which control actuators based on sensors.
-* Use a two or more layer PCB.
-* Use 25% or more surface mount components that can be hand soldered.
 
 ###  Statement
 As a part of ECE 411 and future capstone project preparation, our team is implementing a tilt maze type game using the disciplined design process that taught in class. This practicum project is intended to give us some necessary implementation skills as well as project management. We believe this design will meet all the aspects and requirement. Our goal is to have a working project to demonstrate at the end of the course. 
