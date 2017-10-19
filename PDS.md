@@ -34,12 +34,7 @@ The project will be designed and debugged in specific steps:
 2. Design schematic for each section of project.  
 3. Wire and test each section individually using Arduino UNO as Microcontroller.
 4. Wire and test each section using individual Atmel328p as Microcontroller.  
-5. Prepare final design schematic and board for production.
-    
-[General ideas/steps of how we're going to do the project]  
-
-### Functionality/Performance/Economic/(Include marketing requirement)
-[something]  
+5. Prepare final design schematic and board for production. 
 
 ### Documentation and Access
 All the code and documentation files of the project will be shared via GitHub (https://github.com/DanaAlkattan/ECE411-Project).
