@@ -39,6 +39,10 @@ The project will be designed and debugged in specific steps:
 ### Documentation and Access
 All the code and documentation files of the project will be shared via GitHub (https://github.com/DanaAlkattan/ECE411-Project).
 
+### Functionality and Performance
+This device will be based on the Atmel atmega 328p microcontroller. The product will have one or two buttons to handle power on and reset, and one or two LEDs to indicate the state of the device: on/off, game ready/game started. There will be an LED matrix that will display the game, and an accelerometer input will convert the tilt of the device to movement on the LED screen.   
+This device will function in environments between 0 C and 60 C. It will use as a power source two AA batteries in series or 1 9volt battery.
+
 ### Evaluation
 The following methods and factor will be used in order to evaluate the efficacy of the Project:
 * Timing.
