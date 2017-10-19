@@ -26,7 +26,7 @@ In order to complete with the requirements for the practicum class, we are desig
 * Use 25% or more surface mount components that can be hand soldered.
 
 ###  Statement
-[What will be the end result of the project? 
+As a part of ECE 411 and future capstone project preparation, our team is implementing a tilt maze type game using the disciplined design process that taught in class. This practicum project is intended to give us some necessary implementation skills as well as project management. We believe this design will meet all the aspects and requirement. Our goal is to have a working project to demonstrate at the end of the course. 
 
 ### Design and Technical Approach   
 The project will be designed and debugged in specific steps:  
