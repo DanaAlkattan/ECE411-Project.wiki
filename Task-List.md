@@ -5,8 +5,8 @@
 | Maze generation algorithm                                |       Will?      |               |
 | Accelerometer (light led up when tilting)                |       Thao       | 10/28         |
 | ATmega with AVR kit                                      |       Thao       | 10/26 (ask TA)|
-| Board layout                                             |       Dana       | ????          |
-|                                                          |                  |               |
+| Preliminary Board layout                                 |       Dana       | 11/3          |
+| Final Board Layout                                       |       Dana       | 11/6          |
 |                                                          |                  |               |
 |                                                          |                  |               |
 |                                                          |                  |               |
