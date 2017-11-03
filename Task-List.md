@@ -10,5 +10,5 @@
 | Maze generation algorithm                           |       Will?      |               |              |
 | Preliminary Board layout                            |       Dana       | 11/2          |              |
 | Final Board Layout                                  |       Dana       | 11/6          |              |
-|                                                     |                  |               |              |
+| Create BOM                                          |                  |               |              |
 |                                                     |                  |               |              |
