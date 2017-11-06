@@ -8,8 +8,8 @@
 | Start Microsoft Project Page                        |       Will       | 11/1          |    Done      |
 | Do final Schematic                                  |  Will, Andrew    | 11/2          |    Done      |
 | Maze generation algorithm                           |       Thao       |               |              |
-| Preliminary Board layout                            |       Dana       |               |              |
-| Final Board Layout                                  |       Dana       |               |              |
+| Preliminary Board layout                            |      Andrew      | 11/9          |              |
+| Final Board Layout                                  |      Andrew      | 11/16         |              |
 | Create BOM                                          |                  |               |              |
 | Examine shift register                              |   Thao and Dana  | 11/4          |    Done      |
 |                                                     |                  |               |              |
